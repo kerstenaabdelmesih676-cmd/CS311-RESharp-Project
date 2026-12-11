@@ -202,7 +202,7 @@ class Parser:
                 raise ValueError("Missing closing parenthesis")
             return node
         if ch == ".":
-            return _UNIVERSE
+            return ("any",)
         if ch == "\\":
             escaped = self.take()
             if escaped is None:
